@@ -1,0 +1,11 @@
+engineer_id,name,skills,status,open_tickets
+E01,Riya Sharma,"Network;VPN",available,2
+E02,Karan Mehta,"Network;Hardware",available,5
+E03,Neha Verma,"Access;Email",available,1
+E04,Amit Singh,"Software;Access",busy,3
+E05,Pooja Nair,"Hardware;Software",available,4
+E06,Rahul Das,"VPN;Network;Access",offline,0
+E07,Sneha Iyer,"Email;Software",available,2
+E08,Vikram Rao,"Access;Hardware",on_leave,1
+E09,Anjali Gupta,"Network;Email",available,3
+E10,Manish Kohli,"Software;Hardware;VPN",available,6
